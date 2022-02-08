@@ -35,6 +35,9 @@ public class Example {
 
 ## Clause Parameters
 Each clause takes parameters in order to let you specify its behaviour during tests. Here are each of the clauses with links to more information about them specifically.
+
+All clauses allow you to optionally specify a `name` parameter. This helps with retrieving their values later if you choose to do so.
+
 [TODO]
 
 ## Examples
