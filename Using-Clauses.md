@@ -38,6 +38,7 @@ Each clause takes parameters in order to let you specify its behaviour during te
 
 All clauses allow you to optionally specify a `name` parameter. This helps with retrieving their values later if you choose to do so.
 
+Here are links to detailed documentation about each Clause:
 [TODO]
 
 ## Examples
