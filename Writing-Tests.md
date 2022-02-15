@@ -37,7 +37,7 @@ public Clause[] testSentence() {
 This method should simply call and run the main method of the class you are intending to test. For example, let's say we want to test the output of a class called `Example`:
 ```java
 public void runMain() {
-    Example.main(new String[]{});
+    Example.main(new String[0]);
 }
 ```
 
