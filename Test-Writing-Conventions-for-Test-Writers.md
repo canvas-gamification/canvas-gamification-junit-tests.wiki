@@ -12,6 +12,9 @@ Where `Question_Type` must be one of these:
 - `Parsons with distractors`
 - For Java questions, omit the question type comment entirely
 
+### About Assert Messages
+Make sure your assert messages are grammatically sound sentences, that are written in good English, and end with punctuations.
+
 ### IntelliJ formatting
 Make sure to use `CTRL+ALT+L` to autoformat all of your files before committing changes to ensure consistency.
 
