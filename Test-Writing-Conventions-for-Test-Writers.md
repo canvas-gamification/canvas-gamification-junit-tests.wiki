@@ -1,3 +1,5 @@
+## Injections
+For an example of how to use injections in input tests refer to (https://github.com/canvas-gamification/canvas-gamification-junit-tests/pull/54)
 ## Minor Issues
 ### Question Type Notation
 Make sure to place a comment under the test class declaration to signify what type of question it is testing. The format of doing so will be:
